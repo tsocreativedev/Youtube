@@ -1,0 +1,673 @@
+<!-- <!DOCTYPE html>
+<html>
+
+<head>
+    <title>YouTube</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="general.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="left-section">
+            <img class="hamburger-menu-logo" src="Images/icons/hamburger-menu.svg">
+            <img class="youtube-logo" src="Images/icons/youtube-logo.svg">
+        </div>
+
+        <div class="middle-section">
+            <input class="search-bar" type="text" placeholder="Search">
+            <button class="search-icon-button">
+                <img class="search-icon" src="Images/icons/search.svg">
+                <div class="tooltip">Search</div>
+            </button>
+            <button class="voice-search-icon-button">
+                <img class="voice-search-icon" src="Images/icons/voice-search-icon.svg">
+                <div class="tooltip">Search with your voice</div>
+            </button>
+        </div>
+
+        <div class="right-section">
+            <div class="upload-logo-div">
+                <img class="upload-logo" src="Images/icons/upload.svg">
+                <div class="tooltip">Create</div>
+            </div>
+            <div class="youtube-apps-logo-div">
+                <img class="youtube-apps-logo" src="Images/icons/youtube-apps.svg">
+                <div class="tooltip">YouTube apps</div>
+            </div>
+            <div class="notifications-logo-div">
+                <img class="notifications-logo" src="Images/icons/notifications.svg">
+                <div class="notifications-count">3</div>
+                <div class="tooltip">Notifications</div>
+            </div>
+            <img class="my-channel-picture" src="Images/channel-picture/my-profile-picture.jpg">
+        </div>
+    </header>
+
+    <nav class="sidebar">
+        <div class="icon-box">
+            <img src="Images/icons/home.svg">
+            <div>Home</div>
+        </div>
+        <div class="icon-box">
+            <img src="Images/icons/explore.svg">
+            <div>Explore</div>
+        </div>
+        <div class="icon-box">
+            <img src="Images/icons/subscriptions.svg">
+            <div>Subscription</div>
+        </div>
+        <div class="icon-box">
+            <img src="Images/icons/originals.svg">
+            <div>Originals</div>
+        </div>
+        <div class="icon-box">
+            <img src="Images/icons/youtube-music.svg">
+            <div>YouTube Music</div>
+        </div>
+        <div class="icon-box">
+            <img src="Images/icons/library.svg">
+            <div>Library</div>
+        </div>
+    </nav>
+
+
+    <section class="video-grid">
+        <div>
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture" src="Images/thumbnails/thumbnail-1.webp">
+                <div class="thumbnails-time">14:20</div>
+            </div>
+
+            <div class="video-preview">
+                <div class="channel-picture-div">
+                    <img class="channel-picture" src="Images/channel-picture/channel-6.jpeg">
+                </div>
+
+                <div class="video-info">
+                    <div class="video-title">
+                        New technologies that will blow your mind
+                    </div>
+                    <div class='video-author'>John Mark</div>
+                    <div class="video-views">3.4M views · 6 months ago</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture" src="Images/thumbnails/thumbnail-2.webp">
+                <div class="thumbnails-time">8:22</div>
+            </div>
+
+            <div class="video-preview">
+                <div class="channel-picture-div">
+                    <img class="channel-picture" src="Images/channel-picture/channel-2.jpeg">
+                </div>
+
+                <div class="video-info">
+                    <div class="video-title">
+                        Try Not To Laugh Challenge #9
+                    </div>
+                    <div class='video-author'>John Mark</div>
+                    <div class="video-views">3.4M views · 6 months ago</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture" src="Images/thumbnails/thumbnail-3.webp">
+                <div class="thumbnails-time">9:13</div>
+            </div>
+
+            <div class="video-preview">
+                <div>
+                    <img class="channel-picture" src="Images/channel-picture/channel-3.jpeg">
+                </div>
+
+                <div class="video-info">
+                    <div class="video-title">
+                        Crazy Tik Toks Taken Moments Before DISASTER
+                    </div>
+                    <div class='video-author'>John Mark</div>
+                    <div class="video-views">3.4M views · 6 months ago</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture" src="Images/thumbnails/thumbnail-4.webp">
+                <div class="thumbnails-time">22:09</div>
+            </div>
+
+            <div class="video-preview">
+                <div class="channel-picture-div">
+                    <img class="channel-picture" src="Images/channel-picture/channel-4.jpeg">
+                </div>
+
+                <div class="video-info">
+                    <div class="video-title">
+                        The Simplest Math Problem No One Can Solve - Collatz Conjecture
+                    </div>
+                    <div class='video-author'>John Mark</div>
+                    <div class="video-views">3.4M views · 6 months ago</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture" src="Images/thumbnails/thumbnail-5.webp">
+                <div class="thumbnails-time">11:07</div>
+            </div>
+
+            <div class="video-preview">
+                <div class="channel-picture-div">
+                    <img class="channel-picture" src="Images/channel-picture/channel-5.jpeg">
+                </div>
+
+                <div class="video-info">
+                    <div class="video-title">
+                        Kadane's Algorithm to Maximum Sum Subarray Problem
+                    </div>
+                    <div class='video-author'>John Mark</div>
+                    <div class="video-views">3.4M views · 6 months ago</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture" src="Images/thumbnails/thumbnail-6.webp">
+                <div class="thumbnails-time">11:59</div>
+            </div>
+
+            <div class="video-preview">
+                <div class="channel-picture-div">
+                    <img class="channel-picture" src="Images/channel-picture/channel-6.jpeg">
+                </div>
+
+                <div class="video-info">
+                    <div class="video-title">
+                        Anything You Can Fit In The Circle I'll Pay For
+                    </div>
+                    <div class='video-author'>John Mark</div>
+                    <div class="video-views">3.4M views · 6 months ago</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture" src="Images/thumbnails/thumbnail-7.webp">
+                <div class="thumbnails-time">10:13</div>
+            </div>
+
+            <div class="video-preview">
+                <div class="channel-picture-div">
+                    <img class="channel-picture" src="Images/channel-picture/channel-7.jpeg">
+                </div>
+
+                <div class="video-info">
+                    <div class="video-title">
+                        Why Planes Don't Fly Over Tibet
+                    </div>
+                    <div class='video-author'>John Mark</div>
+                    <div class="video-views">3.4M views · 6 months ago</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture" src="Images/thumbnails/thumbnail-8.webp">
+                <div class="thumbnails-time">7:12</div>
+            </div>
+
+            <div class="video-preview">
+                <div class="channel-picture-div">
+                    <img class="channel-picture" src="Images/channel-picture/channel-8.jpeg">
+                </div>
+
+                <div class="video-info">
+                    <div class="video-title">
+                        Inside The World's Biggest Passenger Plane
+                    </div>
+                    <div class='video-author'>John Mark</div>
+                    <div class="video-views">3.4M views · 6 months ago</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture" src="Images/thumbnails/thumbnail-9.webp">
+                <div class="thumbnails-time">13:17</div>
+            </div>
+
+            <div class="video-preview">
+                <div class="channel-picture-div">
+                    <img class="channel-picture" src="Images/channel-picture/channel-9.jpeg">
+                </div>
+
+                <div class="video-info">
+                    <div class="video-title">
+                        The SECRET to Super Human STRENGTH
+                    </div>
+                    <div class='video-author'>John Mark</div>
+                    <div class="video-views">3.4M views · 6 months ago</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture" src="Images/thumbnails/thumbnail-10.webp">
+                <div class="thumbnails-time">7:53</div>
+            </div>
+
+            <div class="video-preview">
+                <div class="channel-picture-div">
+                    <img class="channel-picture" src="Images/channel-picture/channel-10.jpeg">
+                </div>
+
+                <div class="video-info">
+                    <div class="video-title">
+                        How The World's Largest Cruise Ship Makes 30,000 Meals Every...
+                    </div>
+                    <div class='video-author'>John Mark</div>
+                    <div class="video-views">3.4M views · 6 months ago</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture" src="Images/thumbnails/thumbnail-11.webp">
+                <div class="thumbnails-time">4:10</div>
+            </div>
+
+            <div class="video-preview">
+                <div class="channel-picture-div">
+                    <img class="channel-picture" src="Images/channel-picture/channel-11.jpeg">
+                </div>
+
+                <div class="video-info">
+                    <div class="video-title">
+                        Dubai's Crazy Underwater Train and Other Things #Only in Dubai
+                    </div>
+                    <div class='video-author'>John Mark</div>
+                    <div class="video-views">3.4M views · 6 months ago</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture" src="Images/thumbnails/thumbnail-12.webp">
+                <div class="thumbnails-time">4:51</div>
+            </div>
+
+            <div class="video-preview">
+                <div class="channel-picture-div">
+                    <img class="channel-picture" src="Images/channel-picture/channel-12.jpeg">
+                </div>
+
+                <div class="video-info">
+                    <div class="video-title">
+                        What would happen if you didn't drink water? - Mia Nacamulli
+                    </div>
+                    <div class='video-author'>John Mark</div>
+                    <div class="video-views">3.4M views · 6 months ago</div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>YouTube</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="general.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="left-section">
+            <img class="hamburger-menu-logo" src="Images/icons/hamburger-menu.svg">
+            <img class="youtube-logo" src="Images/icons/youtube-logo.svg">
+        </div>
+
+        <div class="middle-section">
+            <input class="search-bar" type="text" placeholder="Search">
+            <button class="search-icon-button">
+                <img class="search-icon" src="Images/icons/search.svg">
+                <div class="tooltip">Search</div>
+            </button>
+            <button class="voice-search-icon-button">
+                <img class="voice-search-icon" src="Images/icons/voice-search-icon.svg">
+                <div class="tooltip">Search with your voice</div>
+            </button>
+        </div>
+
+        <div class="right-section">
+            <div class="upload-logo-div">
+                <img class="upload-logo" src="Images/icons/upload.svg">
+                <div class="tooltip">Create</div>
+            </div>
+            <div class="youtube-apps-logo-div">
+                <img class="youtube-apps-logo" src="Images/icons/youtube-apps.svg">
+                <div class="tooltip">YouTube apps</div>
+            </div>
+            <div class="notifications-logo-div">
+                <img class="notifications-logo" src="Images/icons/notifications.svg">
+                <div class="notifications-count">3</div>
+                <div class="tooltip">Notifications</div>
+            </div>
+            <img class="my-channel-picture" src="Images/channel-picture/my-profile-picture.jpg">
+        </div>
+    </header>
+
+    <nav class="sidebar">
+        <div class="icon-box">
+            <img src="Images/icons/home.svg">
+            <div>Home</div>
+        </div>
+        <div class="icon-box">
+            <img src="Images/icons/explore.svg">
+            <div>Explore</div>
+        </div>
+        <div class="icon-box">
+            <img src="Images/icons/subscriptions.svg">
+            <div>Subscription</div>
+        </div>
+        <div class="icon-box">
+            <img src="Images/icons/originals.svg">
+            <div>Originals</div>
+        </div>
+        <div class="icon-box">
+            <img src="Images/icons/youtube-music.svg">
+            <div>YouTube Music</div>
+        </div>
+        <div class="icon-box">
+            <img src="Images/icons/library.svg">
+            <div>Library</div>
+        </div>
+    </nav>
+
+
+    <section class="video-grid">
+
+        <!-- 1. AI TECHNOLOGY -->
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture"
+                    src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&auto=format&fit=crop"
+                    alt="Artificial intelligence technology">
+                <div class="thumbnails-time">18:42</div>
+            </div>
+            <div class="video-preview">
+                <img class="channel-picture" src="https://i.pravatar.cc/100?img=12" alt="Alex Morgan">
+                <div class="video-info">
+                    <div class="video-title">How Artificial Intelligence Is Changing the World in 2025</div>
+                    <div class="video-author">Future Explained</div>
+                    <div class="video-views">824K views · 2 weeks ago</div>
+                    <div class="video-description">Explore how AI is transforming healthcare, education, business and
+                        everyday life.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. PROGRAMMING -->
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture"
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&auto=format&fit=crop"
+                    alt="Software developer coding">
+                <div class="thumbnails-time">24:16</div>
+            </div>
+            <div class="video-preview">
+                <img class="channel-picture" src="https://i.pravatar.cc/100?img=11" alt="Daniel">
+                <div class="video-info">
+                    <div class="video-title">Learn JavaScript From Scratch – Complete Beginner Tutorial</div>
+                    <div class="video-author">Code With Daniel</div>
+                    <div class="video-views">1.2M views · 1 month ago</div>
+                    <div class="video-description">A beginner-friendly introduction to JavaScript, variables, functions
+                        and
+                        programming logic.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. TRAVEL -->
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture"
+                    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&auto=format&fit=crop"
+                    alt="Beautiful mountain landscape">
+                <div class="thumbnails-time">16:35</div>
+            </div>
+            <div class="video-preview">
+                <img class="channel-picture" src="https://i.pravatar.cc/100?img=47" alt="Sophia">
+                <div class="video-info">
+                    <div class="video-title">I Visited One of the Most Beautiful Places on Earth!</div>
+                    <div class="video-author">Travel With Sophia</div>
+                    <div class="video-views">456K views · 5 days ago</div>
+                    <div class="video-description">Join me on an unforgettable journey through beautiful landscapes and
+                        hidden destinations.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. BUSINESS -->
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture"
+                    src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop"
+                    alt="Business analytics dashboard">
+                <div class="thumbnails-time">12:08</div>
+            </div>
+            <div class="video-preview">
+                <img class="channel-picture" src="https://i.pravatar.cc/100?img=68" alt="Michael">
+                <div class="video-info">
+                    <div class="video-title">5 Business Skills Everyone Should Learn in 2025</div>
+                    <div class="video-author">The Growth Hub</div>
+                    <div class="video-views">312K views · 3 weeks ago</div>
+                    <div class="video-description">Discover practical skills that can help you build a business and grow
+                        your career.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. SPACE AND SCIENCE -->
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture"
+                    src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=800&auto=format&fit=crop"
+                    alt="Galaxy and stars">
+                <div class="thumbnails-time">21:45</div>
+            </div>
+            <div class="video-preview">
+                <img class="channel-picture" src="https://i.pravatar.cc/100?img=13" alt="Chris">
+                <div class="video-info">
+                    <div class="video-title">What Happens When You Travel Beyond Our Solar System?</div>
+                    <div class="video-author">Science Central</div>
+                    <div class="video-views">2.4M views · 2 months ago</div>
+                    <div class="video-description">A fascinating exploration of distant stars, galaxies and the
+                        mysteries of
+                        our universe.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. FOOD -->
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture"
+                    src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800&auto=format&fit=crop"
+                    alt="Healthy food">
+                <div class="thumbnails-time">14:32</div>
+            </div>
+            <div class="video-preview">
+                <img class="channel-picture" src="https://i.pravatar.cc/100?img=44" alt="Emma">
+                <div class="video-info">
+                    <div class="video-title">Easy Healthy Meals You Can Prepare in Just 15 Minutes</div>
+                    <div class="video-author">Kitchen With Emma</div>
+                    <div class="video-views">189K views · 1 week ago</div>
+                    <div class="video-description">Simple, delicious and affordable meal ideas for your everyday cooking
+                        routine.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7. GAMING -->
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture"
+                    src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&auto=format&fit=crop"
+                    alt="Gaming setup">
+                <div class="thumbnails-time">28:19</div>
+            </div>
+            <div class="video-preview">
+                <img class="channel-picture" src="https://i.pravatar.cc/100?img=60" alt="Ryan">
+                <div class="video-info">
+                    <div class="video-title">Building the Ultimate Gaming Setup on a Budget</div>
+                    <div class="video-author">GameZone</div>
+                    <div class="video-views">678K views · 3 weeks ago</div>
+                    <div class="video-description">A complete guide to choosing gaming equipment without spending too
+                        much
+                        money.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 8. AUTOMOBILES -->
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture"
+                    src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&auto=format&fit=crop"
+                    alt="Luxury sports car">
+                <div class="thumbnails-time">11:54</div>
+            </div>
+            <div class="video-preview">
+                <img class="channel-picture" src="https://i.pravatar.cc/100?img=52" alt="David">
+                <div class="video-info">
+                    <div class="video-title">Inside the World's Most Beautiful Luxury Cars</div>
+                    <div class="video-author">Auto Focus</div>
+                    <div class="video-views">945K views · 6 days ago</div>
+                    <div class="video-description">Take a closer look at luxury automotive design, performance and
+                        impressive features.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 9. ARCHITECTURE -->
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture"
+                    src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&auto=format&fit=crop"
+                    alt="Modern luxury house">
+                <div class="thumbnails-time">19:07</div>
+            </div>
+            <div class="video-preview">
+                <img class="channel-picture" src="https://i.pravatar.cc/100?img=49" alt="Olivia">
+                <div class="video-info">
+                    <div class="video-title">Inside a Stunning Modern Home With Minimalist Architecture</div>
+                    <div class="video-author">Design Inspiration</div>
+                    <div class="video-views">567K views · 1 month ago</div>
+                    <div class="video-description">Explore modern architecture, beautiful interiors and creative home
+                        designs.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 10. FITNESS -->
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture"
+                    src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&auto=format&fit=crop"
+                    alt="Fitness workout">
+                <div class="thumbnails-time">09:41</div>
+            </div>
+            <div class="video-preview">
+                <img class="channel-picture" src="https://i.pravatar.cc/100?img=57" alt="James">
+                <div class="video-info">
+                    <div class="video-title">10 Simple Exercises to Improve Your Fitness at Home</div>
+                    <div class="video-author">FitLife Daily</div>
+                    <div class="video-views">1.8M views · 2 months ago</div>
+                    <div class="video-description">Learn simple home exercises to improve your strength, mobility and
+                        fitness.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 11. WILDLIFE -->
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture"
+                    src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800&auto=format&fit=crop"
+                    alt="Wildlife in nature">
+                <div class="thumbnails-time">32:14</div>
+            </div>
+            <div class="video-preview">
+                <img class="channel-picture" src="https://i.pravatar.cc/100?img=15" alt="Noah">
+                <div class="video-info">
+                    <div class="video-title">Wild Animals in Their Natural Habitat – A Beautiful Documentary</div>
+                    <div class="video-author">Nature Discovery</div>
+                    <div class="video-views">3.1M views · 4 months ago</div>
+                    <div class="video-description">Discover amazing wildlife and the incredible environments animals
+                        call
+                        home.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 12. SMARTPHONES -->
+        <div class="video-container">
+            <div class="thumbnails-picture-div">
+                <img class="thumbnails-picture"
+                    src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&auto=format&fit=crop"
+                    alt="Modern smartphone">
+                <div class="thumbnails-time">15:26</div>
+            </div>
+            <div class="video-preview">
+                <img class="channel-picture" src="https://i.pravatar.cc/100?img=33" alt="Ethan">
+                <div class="video-info">
+                    <div class="video-title">Best Smartphones to Consider Before Buying in 2025</div>
+                    <div class="video-author">Tech Review Daily</div>
+                    <div class="video-views">732K views · 2 weeks ago</div>
+                    <div class="video-description">Compare smartphone features, cameras, performance and battery life
+                        before
+                        buying.</div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+</body>
+
+</html>
